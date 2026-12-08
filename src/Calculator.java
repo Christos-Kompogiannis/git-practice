@@ -2,7 +2,7 @@ public class Calculator {
 
     public static void main(String[] args) {
 
-        System.out.println(add(5, 3));
+        System.out.println("Result = " + add(5, 3));
 
         System.out.println(sub(7, 4));
     }
